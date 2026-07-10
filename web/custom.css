@@ -1,0 +1,46 @@
+.customToolbarButton {
+  font-size: 12px;
+  line-height: 14px;
+  font-family: message-box, sans-serif;
+  white-space: nowrap;
+  width: auto;
+  height: 28px;
+  padding: 8px;
+  margin: 6px;
+  color: var(--main-color);
+  background-color: transparent;
+  border: 1px solid var(--field-border-color);
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.customToolbarButton::before {
+  content: none;
+}
+
+.customToolbarButton:is(:hover, :focus-visible) {
+  background-color: var(--button-hover-color);
+}
+
+.customToolbarButton:active {
+  background-color: var(--toggled-btn-bg-color);
+}
+
+.customToolbarButton:disabled {
+  opacity: 0.5;
+  cursor: default;
+  pointer-events: none;
+}
+
+@media (max-width: 780px) {
+  .customToolbarButton {
+    padding-inline: 4px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 560px) {
+  .customToolbarButton {
+    display: none;
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "pdfjs-custom-viewer",
+  "private": true,
+  "version": "1.0.0",
+  "description": "PDF.js viewer customized with a 'jump to middle page' toolbar button",
+  "scripts": {
+    "dev": "http-server . -p 8080 -c-1 -o /index.html"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
